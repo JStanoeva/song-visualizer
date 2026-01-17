@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stellarmelt - Cosmic Nebula</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@300;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Landing / Audio Upload Overlay -->
+    <div id="landing-overlay">
+      <div class="drop-zone" id="drop-zone">
+        <h1 class="brand-title">Stellarmelt</h1>
+        <p class="ui-text">Initiate Sequence</p>
+        <p class="ui-text ui-text--hint">Drag & Drop Audio (.wav / .mp3)</p>
+      </div>
+      <input type="file" id="file-input" accept="audio/*" />
+
+      <button id="btn-ignite" class="btn-ignite">IGNITE UNIVERSE</button>
+      <p id="status-text"></p>
+    </div>
+
+    <!-- 3D Background -->
+    <div id="canvas-container"></div>
+
+    <!-- Content -->
+    <div class="title-container" id="main-ui">
+      <div class="subtitle">Stellarmelt</div>
+      <div class="subtitle-tagline">AETHER & MIND</div>
+    </div>
+
+    <!-- Scroll Track -->
+    <div class="scroll-track"></div>
+    <script src="script.js" defer></script>
+  </body>
+</html>
